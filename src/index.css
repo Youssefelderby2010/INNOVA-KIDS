@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-arabic: "Alexandria", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-latin: "Plus Jakarta Sans", "Alexandria", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #070B18;
+    color: #F1F5F9;
+    font-family: var(--font-arabic);
+  }
+
+  html[lang="en"] {
+    font-family: var(--font-latin);
+  }
+
+  body {
+    overflow-x: hidden;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #38BDF8;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle atmospheric backdrop mesh matching deep navy + indigo + sky + emerald identity */
+.curriculum-backdrop {
+  background-color: #070B18;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 15% 0%, rgba(99, 102, 241, 0.16), transparent 65%),
+    radial-gradient(ellipse 60% 40% at 85% 8%, rgba(14, 165, 233, 0.13), transparent 60%),
+    radial-gradient(ellipse 50% 35% at 50% 100%, rgba(16, 185, 129, 0.08), transparent 65%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

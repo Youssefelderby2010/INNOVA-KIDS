@@ -1,0 +1,6 @@
+{
+  "name": "من الفكرة إلى الابتكار | From Idea to Innovation",
+  "description": "منهج تكنولوجي إبداعي متكامل للأطفال من الصف الرابع إلى الصف السادس الابتدائي — من أول لعبة إلى منتجات رقمية وحلول ذكية بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
